@@ -1,3 +1,4 @@
+print("Hajrá fradi")
 #1
 for szam in range(1,31):
     if szam % 2 == 0:
